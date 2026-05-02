@@ -1,0 +1,10 @@
+{
+  "name": "dj-oauth",
+  "version": "1.0.0",
+  "description": "GitHub OAuth proxy for Decap CMS on giorgiolorefice.com",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
